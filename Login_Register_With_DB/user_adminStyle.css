@@ -1,0 +1,37 @@
+
+body{
+    background-color: #c9d6ff;
+    background: linear-gradient(to right, #e2e2e2, #c9d6ff);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    height: 100vh;
+}
+h1{
+    font-size: 50px;
+}
+span{
+    color: #7494ec;
+    
+}
+.box p{
+    font-size: 22px;
+}
+.box{
+    text-align: center;
+}
+.box button{
+    background-color: #7494ec;
+    font-size: 22px;
+    padding: 10px 45px;
+    border: 1px solid transparent;
+    border-radius: 8px;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    margin-top: 10px;
+    cursor: pointer;
+}
+/* .box p{
+    background-color: blue;
+} */
